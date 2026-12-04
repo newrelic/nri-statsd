@@ -1,6 +1,6 @@
 FROM atlassianlabs/gostatsd:41.1.12 AS gostatsd
 
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 RUN apk --no-cache add \
     ca-certificates file
